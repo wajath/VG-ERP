@@ -31,11 +31,6 @@ jobs:
           npm run build
           npx cap sync ios
 
-      - name: Set Up CocoaPods
-        run: |
-          cd client/ios/App
-          pod install
-
       - name: Build iOS Application (.app)
         run: |
           cd client/ios/App
