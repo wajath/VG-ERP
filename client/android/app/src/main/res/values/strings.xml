@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GeneratorERP</string>
+    <string name="title_activity_main">GeneratorERP</string>
+    <string name="package_name">com.generator.erp</string>
+    <string name="custom_url_scheme">com.generator.erp</string>
+</resources>
