@@ -22,4 +22,4 @@ Review `docker-compose.yml`, its ports, volumes, and credentials before starting
 
 ## License
 
-No root license is specified in this repository at this revision; the backend package is marked UNLICENSED. Public availability alone does not grant open-source reuse rights. Contact the repository owner about permissions.
+Original project code is licensed under the MIT License; see [LICENSE](LICENSE). Third-party components retain their own licenses. The backend package metadata currently says UNLICENSED and private; review it before distributing the package.
